@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+    <html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta  name="viewport" content="width=device-width, initial-scale=1">
+        <title >Cabeçalho</title>
+        <link rel="stylesheet" href="main.css">
+        <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f2f2f2;
+            color: #222;
+            line-height: 1.6;
+        }
+
+        /* Cabeçalho */
+        header {
+            background-color: #171717;
+            color: white;
+            text-align: center;
+            padding: 35px;
+            border-bottom: 4px solid #e63946;
+        }
+
+        header h1 {
+            font-size: 34px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* Menu */
+        nav {
+            background-color: #252525;
+            text-align: center;
+            padding: 15px;
+            color: white;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #e63946;
+        }
+
+        /* Conteúdo principal */
+        main {
+            max-width: 850px;
+            margin: 45px auto;
+            padding: 0 20px;
+        }
+
+        /* Seção de planos */
+        section {
+            background-color: white;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            border-left: 5px solid #e63946;
+        }
+
+        section h2 {
+            color: #171717;
+            font-size: 26px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        ul {
+            padding-left: 25px;
+        }
+
+        li {
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+
+        li span {
+            color: #e63946;
+            font-weight: bold;
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: #171717;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            border-top: 4px solid #e63946;
+        }
+
+    </style>
+    </head>
+    <body>
+        <header>
+            <h1>Academia FitMais</h1>
+        </header>
+
+        <nav>
+            Menu:
+            <a href="#planos">Planos</a>
+            <a href="#contatos">Contatos</a>
+        </nav>
+        
+
+        <main>
+            <section id="planos">
+                <h2>Nossos Planos</h2>
+                <ul>
+                    <li>Mensal: <span>R$ 98,90</span></li>
+                    <li>Anual: <span>R$ 799,00</span></li>
+                </ul>
+            </section>
+
+        </main>
+
+        <footer>Av. Central, nº 500, Maracanaú</footer>
+    
+
+    </body>
+    </html>
