@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Classes e ID</title>
+    <style>
+        /* CLASSE: começa com ponto (.) e pode ser usada em VÁRIOS elementos */
+        .caixa {
+            border: 2px solid #333;
+            border-radius: 8px;
+            padding: 10px;
+            margin: 10px 0;
+            background-color: #f0f0f0;
+        }
+
+        .destaque {
+            color: #c0392b;
+            font-weight: bold;
+        }
+
+        /* ID: começa com cerquilha (#) e deve ser ÚNICO na página */
+        #titulo-principal {
+            color: #2c3e50;
+            text-align: center;
+        }
+
+        #caixa-especial {
+            background-color: #d4f1d4;
+            border-color: #27ae60;
+        }
+    </style>
+</head>
+<body>
+    <!-- ID: só existe UM elemento com id="titulo-principal" -->
+    <h1 id="titulo-principal">Classes e ID</h1>
+
+    <!-- CLASSE: a mesma classe "caixa" é reutilizada em várias divs -->
+    <div class="caixa">
+        <p>Caixa 1 — usa a classe <span class="destaque">caixa</span>.</p>
+    </div>
+
+    <div class="caixa">
+        <p>Caixa 2 — também usa a classe <span class="destaque">caixa</span>.</p>
+    </div>
+
+    <!-- Um elemento pode ter uma classe E um id ao mesmo tempo -->
+    <div class="caixa" id="caixa-especial">
+        <p>Caixa 3 — usa a classe <span class="destaque">caixa</span> e o id <span class="destaque">caixa-especial</span>.</p>
+    </div>
+
+    <!-- Um elemento pode ter VÁRIAS classes, separadas por espaço -->
+    <p class="caixa destaque">Este parágrafo usa duas classes: "caixa" e "destaque".</p>
+</body>
+</html>
