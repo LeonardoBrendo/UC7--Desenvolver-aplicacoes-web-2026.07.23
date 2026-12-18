@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+    <html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta  name="viewport" content="width=device-width, initial-scale=1">
+        <title >Vaga</title>
+
+        <style>
+                * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        background: #15151d;
+        color: #eeeeF5;
+        min-height: 100vh;
+        padding: 50px 20px;
+    }
+
+    main {
+        max-width: 800px;
+        margin: 0 auto;
+        background: #22222e;
+        padding: 40px;
+        border-radius: 18px;
+        border: 1px solid #39394b;
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.35);
+    }
+
+    h1 {
+        font-size: 34px;
+        color: #ff9b71;
+        margin-bottom: 30px;
+        padding-bottom: 18px;
+        border-bottom: 2px solid #464052;
+    }
+
+    dl {
+        display: grid;
+        grid-template-columns: 150px 1fr;
+        gap: 15px;
+        background: #2c2c3b;
+        padding: 25px;
+        border-radius: 12px;
+        margin-bottom: 35px;
+    }
+
+    dt {
+        color: #b69aff;
+        font-weight: bold;
+    }
+
+    dd {
+        color: #e0dfeb;
+    }
+
+    section {
+        margin-bottom: 30px;
+    }
+
+    h2 {
+        color: #ff9b71;
+        font-size: 22px;
+        margin-bottom: 15px;
+    }
+
+    ul {
+        list-style: none;
+    }
+
+    section li {
+        padding: 12px 15px;
+        margin-bottom: 9px;
+        background: #2c2c3b;
+        border-left: 3px solid #a78bfa;
+        border-radius: 6px;
+        color: #d8d7e2;
+        transition: 0.3s;
+    }
+
+    section li:hover {
+        background: #383849;
+        transform: translateX(5px);
+    }
+
+    details {
+        background: #2c2c3b;
+        padding: 20px;
+        border-radius: 10px;
+        margin: 30px 0;
+        border: 1px solid #464052;
+    }
+
+    summary {
+        color: #ffad82;
+        font-weight: bold;
+        cursor: pointer;
+        font-size: 17px;
+    }
+
+    details ul {
+        margin-top: 18px;
+        padding-left: 20px;
+        list-style: disc;
+        color: #d8d7e2;
+        line-height: 2;
+    }
+
+    p {
+        background: #342c42;
+        padding: 18px;
+        border-radius: 8px;
+        border-left: 4px solid #b69aff;
+        color: #eee5ff;
+        margin-top: 25px;
+    }
+
+    time {
+        color: #ffad82;
+        font-weight: bold;
+    }
+        </style>
+    </head>
+    <body>
+        <main>
+            <h1>Frontend Junior</h1>
+            <dl>
+                <dt>Salário</dt>
+                <dd>
+                    <data value="3500">R$3.500,00</data>
+                </dd>
+
+                <dt>Local</dt>
+                <dd>Fortaleza - CE</dd>
+
+                <dt>Carga horária</dt>
+                <dd>40 horas semanais (segunda a sexta, 8 horas por dia)</dd>
+
+                <dt>Regime</dt>
+                <dd>Híbrido</dd>
+            </dl>
+
+            <section>
+                <h2>Requisitos</h2>
+                <ul>
+                    <li>Conhecimento básico de HTML e CSS.</li>
+                    <li>Noções de JavaScript.</li>
+                    <li>Conhecimento básico de Git e GitHub.</li>
+                    <li>Vontade de aprender e trabalhar em equipe.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Diferenciais</h2>
+                <ul>
+                    <li>Conhecimento em React.</li>
+                    <li>Experiência com projetos pessoais.</li>
+                    <li>Noções de responsividade.</li>
+                    <li>Conhecimentos básicos de Figma.</li>
+                </ul>
+            </section>
+
+            <details>
+                <summary>Benefícios da vaga</summary>
+
+                <ul>
+                    <li>Vale-transporte.</li>
+                    <li>Vale-alimentação.</li>
+                    <li>Plano de saúde.</li>
+                    <li>Desenvolvimento profissional.</li>
+                </ul>
+            </details>
+
+            <p>Prazo de inscrição:
+                <time datetime="2027-01-15">15 de janeiro de 2027</time>
+            </p>
+
+        </main>
+    </body>
+    </html>
